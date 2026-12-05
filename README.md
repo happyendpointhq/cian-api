@@ -278,6 +278,18 @@ one-off file or a recurring export rather than API calls,
 
 ---
 
+## No-code scrapers on Apify
+
+Prefer a form to code? We publish a Cian scraper on the Apify Store. Fill in the input, run it once or on a schedule, and export the results as JSON, CSV or Excel. Runs are billed to your own Apify account. For live data inside an app, use this API.
+
+| Actor | What it collects |
+|---|---|
+| [Cian Daily Rent Scraper: Nightly Prices, Reviews](https://apify.com/happyendpoint/cian-daily-rent-scraper) | Search short-term rentals on Cian, the Russian property portal: flats, single rooms, bed places and houses with nightly prices, stay totals for your dates, deposits and ratings, plus availability calendars, guest reviews and house rules for any rental. |
+
+How the actors, this API and our datasets compare: [Cian scraper guide](https://happyendpoint.com/cian-scraper?utm_source=github&utm_medium=readme&utm_campaign=cian-api). All 59 of our actors, for 27 platforms: [happyendpoint-apify-actors](https://github.com/happyendpointhq/happyendpoint-apify-actors).
+
+---
+
 ## Use it from Claude, Cursor or any MCP client
 
 RapidAPI exposes every endpoint as an MCP tool, so an AI assistant can query Cian without
